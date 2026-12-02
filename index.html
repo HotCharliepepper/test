@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="color-scheme" content="light">
 <meta name="description" content="Weplace 기존 고객을 위한 당근 광고 운영 제안. 운영 범위와 기간별 요금을 확인하고 상담 문의 초안을 작성하세요.">
-<title>Weplace · 광고 운영 제안 · 내부 검토본</title>
+<title>Weplace · 기존 고객 광고 운영 제안</title>
 <style>
 :root {
   --paper: #f6f4eb;
@@ -677,7 +677,7 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 .field-preferences input:checked::before { left:11px; background:#fff9e6; }
 .harvest-button {
   position:absolute; left:50%; top:56.1%; transform:translate(-50%,-50%);
-  width:17%; min-width:44px; aspect-ratio:96/106; display:grid; place-items:center;
+  width:27.2%; min-width:44px; aspect-ratio:96/106; display:grid; place-items:center;
   padding:0; border:0; border-radius:48%; background:transparent; appearance:none;
   -webkit-tap-highlight-color:transparent; touch-action:manipulation; user-select:none; -webkit-user-select:none;
 }
@@ -923,7 +923,7 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 .report-provenance{margin:0 0 18px;color:#e3eadc;font-size:1rem;line-height:1.6}
 .report-source-note{margin-top:15px;color:#e3eadc;font-size:.98rem;line-height:1.65}
 .review-banner{padding:10px var(--gutter);background:#ece1ca;color:#60452f;text-align:center;font-size:.96rem;font-weight:650;line-height:1.5}
-.price-base .pencil-strike{display:none}
+.price-base .pencil-strike{display:block}
 .purpose-economy{margin:18px 0 0;color:#425945;font-size:1rem;line-height:1.7;max-width:65ch}
 /* Reallocate existing whitespace rather than multiplying page length. */
 @media screen{
@@ -936,6 +936,29 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 @media(max-width:360px){.metric-plot{margin-left:34px}.metric-label strong{font-size:1rem}.metric-label time{font-size:.79rem}.metric-point .metric-label{padding-inline:2px}.metric-tick span{font-size:.78rem}}
 @media print{.report-layout{display:block}.report-layout .report-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.review-banner{display:block}.metric-chart{break-inside:avoid}.focus-break{padding:20px 0;min-height:0}.hero-actions .quick-consult{display:none}}
 
+
+/* RELEASE · scoped changes */
+.owner-note{margin:clamp(34px,6vw,76px) 0 clamp(28px,4vw,48px);max-width:55ch;padding-left:clamp(14px,2vw,24px);border-left:2px solid #b99c76;color:var(--muted)}
+.owner-note h3{font-size:clamp(1.32rem,2vw,1.85rem);margin:8px 0 12px;color:var(--ink);font-weight:650;line-height:1.45}
+.owner-note p{line-height:1.75}
+.plan-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:start}
+.plan-card.selected-period{background:#e7eddf;border-color:#224b3b}
+.period-choose{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;margin-top:13px;padding:9px 0;border:0;border-top:1px solid #b4c3ae;background:transparent;text-align:left;font-weight:650;font-size:1rem;color:var(--green)}
+.period-choose[aria-expanded=true] span{transform:rotate(180deg)}
+.period-body{margin-top:12px}
+.plan-survey{border-top:1px solid #b4c3ae;padding-top:17px;margin-top:13px;display:grid;gap:15px}
+.plan-survey fieldset{margin:0;padding:0;border:0;min-width:0}
+.plan-survey legend{font-weight:650;line-height:1.5;font-size:1.04rem;margin-bottom:8px}
+.plan-survey label{display:flex;align-items:center;gap:8px;padding:7px 8px;margin:4px 0;border:1px solid #b4c3ae;border-radius:7px;background:#fffef8;font-size:.98rem;line-height:1.5;min-height:44px;cursor:pointer}
+.plan-survey input{accent-color:#224b3b;flex:none;width:16px;height:16px;margin:0}
+.plan-survey .button{font-size:.96rem;padding:10px 8px;width:100%}
+.empty-plot{margin:22px 0 12px;height:clamp(215px,18vw,285px);display:grid;place-items:center;text-align:center;overflow:hidden}
+.empty-grid{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;opacity:.55;pointer-events:none}.empty-grid i{height:1px;background:#72907b}
+.empty-message{position:relative;z-index:1;display:grid;justify-items:center;gap:7px;background:#204838;padding:14px;max-width:95%;font-size:1rem;line-height:1.5;color:#e3eadc}.empty-message strong{font-size:1.13rem;color:#fff9e9}.empty-glyph{width:110px;max-width:70%;margin-bottom:3px}.empty-glyph svg{width:100%;height:auto}
+@media(max-width:1000px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.plan-grid{grid-template-columns:1fr;gap:12px}.plan-card{padding:17px 18px}.empty-plot{margin:18px 0 10px}.owner-note{font-size:1rem}}
+@media print{.plan-survey,.period-choose{display:none!important}.period-body[hidden]{display:block!important}}
+
 </style>
 </head>
 <body>
@@ -944,7 +967,7 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
   <div class="brand"><img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iOTAiIHZpZXdCb3g9IjAgMCA0MDAgOTAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iV2VwbGFjZSI+PHRpdGxlPldlcGxhY2U8L3RpdGxlPjxkZWZzPg0KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJsZWZ0IiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzM5NkI1NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzEyMzcyQyIvPjwvbGluZWFyR3JhZGllbnQ+DQogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9InJpc2UiIHgxPSIwIiB5MT0iMSIgeDI9IjEiIHkyPSIwIj48c3RvcCBzdG9wLWNvbG9yPSIjNjU3RTYyIi8+PHN0b3Agb2Zmc2V0PSIwLjUyIiBzdG9wLWNvbG9yPSIjQzZDREIwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQUFCNjlFIi8+PC9saW5lYXJHcmFkaWVudD4NCiAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZm9sZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMC44IiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0QxRDZCQSIvPjxzdG9wIG9mZnNldD0iMC42IiBzdG9wLWNvbG9yPSIjOEM5RjgwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNDc2NzRGIi8+PC9saW5lYXJHcmFkaWVudD4NCiAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZW5kIiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agc3RvcC1jb2xvcj0iIzVGN0E1QiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0I4QzVBNyIvPjwvbGluZWFyR3JhZGllbnQ+DQogICAgPC9kZWZzPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTkpIHNjYWxlKC4xNjIpIj48Zz4NCiAgICAgIDxwYXRoIGZpbGw9InVybCgjbGVmdCkiIGQ9Ik0xNCAyMEgxMzZDMTc2IDIwIDE5MCAzMCAyMTAgNzRMMzAyIDI2MkMyNjggMjk4IDIyNiAzMDkgMTgzIDMwNUMxNTEgMzAyIDEzNiAyODEgMTE4IDI0NUwzIDM4Qy0zIDI1IDEgMjAgMTQgMjBaIi8+DQogICAgICA8cGF0aCBmaWxsPSJ1cmwoI3Jpc2UpIiBkPSJNMTU2IDI4NkMxNzcgMzExIDIwNyAzMDkgMjI5IDI3NUwzMzAgMTExQzM0MyA4OSAzNTggOTQgMzcxIDEyNkwzMjYgMjI1QzMxMCAyNjUgMjkzIDMwMyAyNDcgMzE3QzIxNiAzMjYgMTc3IDMxOSAxNTYgMjg2WiIvPg0KICAgICAgPHBhdGggZmlsbD0idXJsKCNmb2xkKSIgZD0iTTMzMCAxMTFDMzQxIDkwIDM1NSA5NyAzODMgOTdINDA3QzQ1MCA5NyA0NzEgMTE1IDQ4OCAxNTVMNTI2IDI1MUM1MzQgMjcyIDUzOSAyOTIgNTQ4IDMwM0M1MjggMzIzIDUwMyAzMjMgNDg0IDMwM0M0NzIgMjkxIDQ2NCAyNzEgNDU0IDI0NUwzODkgMTE3QzM2OSA4NCAzNDUgOTIgMzMwIDExMVoiLz4NCiAgICAgIDxwYXRoIGZpbGw9InVybCgjZW5kKSIgZD0iTTQ4NCAzMDNDNTA0IDMyNCA1MjYgMzI1IDU0OCAzMDRDNTY2IDI4NyA1NzYgMjYwIDU4OCAyMzRMNjQ0IDE0N0M2NDkgMTM4IDY0NCAxMzYgNjM2IDEzNkg1OTFDNTY5IDEzNiA1NTcgMTUwIDU0OCAxNzFMNDk2IDI3OEM0ODkgMjkyIDQ4NCAyOTggNDg0IDMwM1oiLz4NCiAgICAgIDxjaXJjbGUgY3g9IjYxOSIgY3k9IjYyIiByPSI2MCIgZmlsbD0iI0M4QTU2QiIvPg0KICAgIDwvZz48L2c+PHBhdGggZmlsbD0iIzIwMzUyRCIgZD0iTTMyIDE0NDhIMzEyTDU3NCAzODJINTg4TDg2NiAxNDQ4SDExMjJMMTQwMiAzODBIMTQxNEwxNjc2IDE0NDhIMTk1NkwxNTQ4IDBIMTI5MEwxMDAwIDEwMThIOTkwTDY5OCAwSDQ0MFoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExOS4wMDAgNjUpIHNjYWxlKDAuMDMxMjUwMDAgLTAuMDMxMjUwMDApIi8+PHBhdGggZmlsbD0iIzIwMzUyRCIgZD0iTTc2IDUzNlE3NiA3MDMgMTQwLjAgODMwLjVRMjA0IDk1OCAzMjAuNSAxMDI5LjBRNDM3IDExMDAgNTkwIDExMDBRNzI4IDExMDAgODQwLjUgMTA0MS4wUTk1MyA5ODIgMTAxOS41IDg1OC41UTEwODYgNzM1IDEwODYgNTUyVjQ3MkgzMjhRMzI5IDM4MSAzNjQuMCAzMTQuNVEzOTkgMjQ4IDQ2MS4wIDIxMy4wUTUyMyAxNzggNjA2IDE3OFE2ODcgMTc4IDc0NC4wIDIwOS4wUTgwMSAyNDAgODI2IDI5MEgxMDc2UTEwNTMgMTk2IDk4OS4wIDEyNS41UTkyNSA1NSA4MjYuNSAxNi41UTcyOCAtMjIgNjA0IC0yMlE0NDIgLTIyIDMyMi41IDQ2LjVRMjAzIDExNSAxMzkuNSAyNDEuMFE3NiAzNjcgNzYgNTM2Wk04NDIgNjQ2UTg0MSA3MjAgODEwLjAgNzc4LjBRNzc5IDgzNiA3MjMuMCA4NjkuMFE2NjcgOTAyIDU5NCA5MDJRNTE5IDkwMiA0NjAuNSA4NjcuNVE0MDIgODMzIDM2OC4wIDc3NC41UTMzNCA3MTYgMzI5IDY0NloiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE3OS43MjUgNjUpIHNjYWxlKDAuMDMxMjUwMDAgLTAuMDMxMjUwMDApIi8+PHBhdGggZmlsbD0iIzIwMzUyRCIgZD0iTTEyMiAxMDg2SDM3MlY5MDhIMzg4UTQyOSA5ODggNTAxLjAgMTA0NC4wUTU3MyAxMTAwIDcwMCAxMTAwUTgyNyAxMTAwIDkyOC41IDEwMzUuMFExMDMwIDk3MCAxMDg5LjAgODQ0LjBRMTE0OCA3MTggMTE0OCA1NDJRMTE0OCAzNjcgMTA5MC4wIDI0MC4wUTEwMzIgMTEzIDkzMC41IDQ2LjVRODI5IC0yMCA3MDAgLTIwUTQ4NCAtMjAgMzg4IDE3MkgzNzhWLTQwOEgxMjJaTTYzMCAxOTBRNzEyIDE5MCA3NzAuMCAyMzUuMFE4MjggMjgwIDg1OC4wIDM2MC4wUTg4OCA0NDAgODg4IDU0NFE4ODggNjQ2IDg1OC41IDcyNS4wUTgyOSA4MDQgNzcxLjAgODQ4LjBRNzEzIDg5MiA2MzAgODkyUTU0OCA4OTIgNDkwLjAgODQ5LjBRNDMyIDgwNiA0MDIuMCA3MjcuNVEzNzIgNjQ5IDM3MiA1NDRRMzcyIDQzOCA0MDIuMCAzNTguMFE0MzIgMjc4IDQ5MC4wIDIzNC4wUTU0OCAxOTAgNjMwIDE5MFoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIxNC42MzcgNjUpIHNjYWxlKDAuMDMxMjUwMDAgLTAuMDMxMjUwMDApIi8+PHBhdGggZmlsbD0iIzIwMzUyRCIgZD0iTTM3OCAwSDEyMlYxNDQ4SDM3OFoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1MS41NTAgNjUpIHNjYWxlKDAuMDMxMjUwMDAgLTAuMDMxMjUwMDApIi8+PHBhdGggZmlsbD0iIzIwMzUyRCIgZD0iTTQ3NiA2MzRRNjQ5IDY0NiA3NTQgNjUwVjczNlE3NTQgODE3IDcwMy4wIDg2MS41UTY1MiA5MDYgNTU4IDkwNlE0NzUgOTA2IDQyMi4wIDg3MS4wUTM2OSA4MzYgMzU0IDc3NkgxMDhRMTE3IDg2OSAxNzQuMCA5NDIuNVEyMzEgMTAxNiAzMzEuMCAxMDU4LjBRNDMxIDExMDAgNTY0IDExMDBRNjc4IDExMDAgNzc4LjUgMTA2NC41UTg3OSAxMDI5IDk0My41IDk0NS41UTEwMDggODYyIDEwMDggNzI2VjBINzY0VjE1MEg3NTZRNzE2IDc0IDYzNi4wIDI2LjBRNTU2IC0yMiA0MzYgLTIyUTMzMSAtMjIgMjQ4LjUgMTYuMFExNjYgNTQgMTE5LjAgMTI4LjBRNzIgMjAyIDcyIDMwNlE3MiA0NzQgMTg1LjUgNTQ4LjVRMjk5IDYyMyA0NzYgNjM0Wk01MDIgMTY2UTU3NyAxNjYgNjM1LjAgMTk2LjBRNjkzIDIyNiA3MjQuNSAyNzcuNVE3NTYgMzI5IDc1NiAzOTBMNzU1IDQ3OUw1MTYgNDY0UTQyMiA0NTYgMzcwLjAgNDE3LjBRMzE4IDM3OCAzMTggMzA4UTMxOCAyMzkgMzY4LjAgMjAyLjVRNDE4IDE2NiA1MDIgMTY2WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjY1Ljc3NSA2NSkgc2NhbGUoMC4wMzEyNTAwMCAtMC4wMzEyNTAwMCkiLz48cGF0aCBmaWxsPSIjMjAzNTJEIiBkPSJNNzYgNTM4UTc2IDcwMyAxNDAuMCA4MzAuNVEyMDQgOTU4IDMyMS41IDEwMjkuMFE0MzkgMTEwMCA1OTYgMTEwMFE3MjcgMTEwMCA4MjkuNSAxMDUyLjBROTMyIDEwMDQgOTkyLjUgOTE2LjBRMTA1MyA4MjggMTA2MiA3MTJIODE4UTgwMiA3OTQgNzQ1LjAgODQ1LjBRNjg4IDg5NiA1OTggODk2UTUxOSA4OTYgNDU5LjUgODUzLjVRNDAwIDgxMSAzNjcuMCA3MzEuNVEzMzQgNjUyIDMzNCA1NDRRMzM0IDQzMyAzNjYuNSAzNTIuNVEzOTkgMjcyIDQ1OC41IDIyOS4wUTUxOCAxODYgNTk4IDE4NlE2ODQgMTg2IDc0My4wIDIzNC4wUTgwMiAyODIgODE4IDM3MEgxMDYyUTEwNTIgMjU1IDk5Mi41IDE2Ni4wUTkzMyA3NyA4MzEuMCAyNy41UTcyOSAtMjIgNTk2IC0yMlE0MzcgLTIyIDMxOS41IDQ5LjBRMjAyIDEyMCAxMzkuMCAyNDcuMFE3NiAzNzQgNzYgNTM4WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjk5LjU2MiA2NSkgc2NhbGUoMC4wMzEyNTAwMCAtMC4wMzEyNTAwMCkiLz48cGF0aCBmaWxsPSIjMjAzNTJEIiBkPSJNNzYgNTM2UTc2IDcwMyAxNDAuMCA4MzAuNVEyMDQgOTU4IDMyMC41IDEwMjkuMFE0MzcgMTEwMCA1OTAgMTEwMFE3MjggMTEwMCA4NDAuNSAxMDQxLjBROTUzIDk4MiAxMDE5LjUgODU4LjVRMTA4NiA3MzUgMTA4NiA1NTJWNDcySDMyOFEzMjkgMzgxIDM2NC4wIDMxNC41UTM5OSAyNDggNDYxLjAgMjEzLjBRNTIzIDE3OCA2MDYgMTc4UTY4NyAxNzggNzQ0LjAgMjA5LjBRODAxIDI0MCA4MjYgMjkwSDEwNzZRMTA1MyAxOTYgOTg5LjAgMTI1LjVROTI1IDU1IDgyNi41IDE2LjVRNzI4IC0yMiA2MDQgLTIyUTQ0MiAtMjIgMzIyLjUgNDYuNVEyMDMgMTE1IDEzOS41IDI0MS4wUTc2IDM2NyA3NiA1MzZaTTg0MiA2NDZRODQxIDcyMCA4MTAuMCA3NzguMFE3NzkgODM2IDcyMy4wIDg2OS4wUTY2NyA5MDIgNTk0IDkwMlE1MTkgOTAyIDQ2MC41IDg2Ny41UTQwMiA4MzMgMzY4LjAgNzc0LjVRMzM0IDcxNiAzMjkgNjQ2WiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMzLjUzOCA2NSkgc2NhbGUoMC4wMzEyNTAwMCAtMC4wMzEyNTAwMCkiLz48cGF0aCBmaWxsPSIjQzhBNTZCIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNzEuNDUwIDU1KSBzY2FsZSguNzgpIiBkPSJNNyAwQzIgMCAwIDMgMCA3QzAgMTEgMiAxMyA2IDEzQzYgMTggMyAyMiAwIDI0QzggMjIgMTUgMTUgMTUgOEMxNSAzIDEyIDAgNyAwWiIvPjwvc3ZnPg0K" width="180" height="41" alt="Weplace"><span>기존 고객 제안서</span></div>
   <nav aria-label="제안서 바로가기"><a href="#channels">운영 채널</a><a href="#reporting">운영 지표</a><a class="price-link" href="#price">제안 금액 보기 <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></nav>
 </div></header>
-<div class="review-banner" role="note">내부 검토본 · 고객사 성과 기록 포함 · 공개 승인 전 외부 공유 금지</div>
+
 <main id="main">
 <section class="hero" id="hero" aria-labelledby="hero-title">
   <div class="wrap">
@@ -1111,7 +1134,7 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
 </section>
 <section class="section report-section" id="reporting" aria-labelledby="reporting-title"><div class="wrap">
   <h2 id="reporting-title">얼마나 보였는지.<br><em>얼마나 찾아봤는지.</em></h2>
-<p class="report-provenance"><strong>마장동 사천본점</strong> · 2026년 운영 기록 · 내부 검토용</p>
+<p class="report-provenance"><strong>우리 매장의 운영 기록</strong> · 보고서 양식 미리보기</p>
   <div class="report-filters" role="group" aria-label="운영 지표 보기" hidden>
     <button type="button" data-report-view="all" aria-pressed="true" aria-controls="evidence-chart report-cards">한눈에 보기</button>
     <button type="button" data-report-view="daangn" aria-pressed="false" aria-controls="evidence-chart report-cards">당근</button>
@@ -1125,37 +1148,12 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
         <span data-series="naver"><i class="legend-line" aria-hidden="true"></i>네이버 · 주간 유입</span>
       </figcaption>
     </div>
-    <div class="metric-axis-title">횟수 (회)</div>
-    <div class="metric-plot" id="evidence-plot" role="img" aria-label="당근 일별 광고 노출. 2026년 11월 29일 4,019회, 2026년 11월 30일 6,462회, 2026년 12월 1일 7,951회. 네이버 주간 플레이스 유입. 2026년 11월 2일부터 8일 405회, 2026년 11월 9일부터 15일 1,085회, 2026년 11월 16일부터 22일 1,122회. 공통 선형 눈금 0~8,000회.">
-      <div class="metric-tick" style="--level:0%"><span>0</span></div>
-<div class="metric-tick" style="--level:25%"><span>2,000</span></div>
-<div class="metric-tick" style="--level:50%"><span>4,000</span></div>
-<div class="metric-tick" style="--level:75%"><span>6,000</span></div>
-<div class="metric-tick" style="--level:100%"><span>8,000</span></div>
-      <div class="metric-bar" data-series="daangn" data-value="4019" data-period="2026년 11월 29일" style="--x:16.666667%;--level:50.2375%">
-            <span class="metric-fill"></span><span class="metric-label"><strong>4,019</strong><time datetime="2026-11-29">11.29</time></span>
-          </div>
-          <div class="metric-bar" data-series="daangn" data-value="6462" data-period="2026년 11월 30일" style="--x:50%;--level:80.775%">
-            <span class="metric-fill"></span><span class="metric-label"><strong>6,462</strong><time datetime="2026-11-30">11.30</time></span>
-          </div>
-          <div class="metric-bar" data-series="daangn" data-value="7951" data-period="2026년 12월 1일" style="--x:83.333333%;--level:99.3875%">
-            <span class="metric-fill"></span><span class="metric-label"><strong>7,951</strong><time datetime="2026-12-01">12.01</time></span>
-          </div>
-      <svg class="metric-line" data-series="naver" viewBox="0 0 600 8000" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path class="line-rim" d="M100 7595 L300 6915 L500 6878" pathLength="1"/>
-        <path class="metric-path" d="M100 7595 L300 6915 L500 6878" pathLength="1"/>
-      </svg>
-      <div class="metric-point" data-series="naver" data-value="405" data-period="2026년 11월 2일부터 8일" style="--x:16.666667%;--level:5.0625%">
-            <span class="metric-dot"></span><span class="metric-label"><strong>405</strong><time datetime="2026-11-02">11.02–08</time></span>
-          </div>
-          <div class="metric-point" data-series="naver" data-value="1085" data-period="2026년 11월 9일부터 15일" style="--x:50%;--level:13.5625%">
-            <span class="metric-dot"></span><span class="metric-label"><strong>1,085</strong><time datetime="2026-11-09">11.09–15</time></span>
-          </div>
-          <div class="metric-point" data-series="naver" data-value="1122" data-period="2026년 11월 16일부터 22일" style="--x:83.333333%;--level:14.025%">
-            <span class="metric-dot"></span><span class="metric-label"><strong>1,122</strong><time datetime="2026-11-16">11.16–22</time></span>
-          </div>
+    <div class="metric-axis-title">기간별 기록 · 실제 수치 입력 전</div>
+    <div class="metric-plot empty-plot" id="evidence-plot" role="img" aria-label="당근 일별 노출과 네이버 주간 유입을 확인하는 보고서 양식. 실제 수치는 아직 입력되지 않았습니다.">
+      <div class="empty-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="empty-message"><span class="empty-glyph" aria-hidden="true"><svg viewBox="0 0 100 52"><g data-series="daangn" fill="none" stroke="#ff9654" stroke-width="2" stroke-dasharray="3 3"><rect x="9" y="15" width="16" height="33" rx="2"/><rect x="42" y="15" width="16" height="33" rx="2"/><rect x="75" y="15" width="16" height="33" rx="2"/></g><g data-series="naver" fill="#204838" stroke="#b5e891" stroke-width="2"><path d="M17 30H83" stroke-dasharray="3 4"/><circle cx="17" cy="30" r="3"/><circle cx="50" cy="30" r="3"/><circle cx="83" cy="30" r="3"/></g></svg></span><strong>우리 매장의 기록이 채워질 자리</strong><span>광고 집행 후 확인된 수치를 기록합니다.</span></div>
     </div>
-    <p class="metric-period-note">2026년 · 날짜는 월.일 표기 <span class="pair-note">· 같은 열의 두 값은 서로 다른 기간·지표이며, 비교 효율이나 인과관계를 의미하지 않습니다.</span></p>
+    <p class="metric-period-note">보고서 구성 예시 · 실제 광고 성과를 표시한 차트가 아닙니다.</p>
   </figure>
 <div class="report-side"><div class="report-grid" id="report-cards">
     <article class="report-card" data-report="daangn">
@@ -1168,24 +1166,24 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
     </article>
   </div>
   <p class="report-note">당근 광고는 주 1회 점검합니다. 마감 보고서에는 광고비·노출·클릭과 확인 가능한 문의를 구분해 담습니다.</p></div></div>
-<p class="report-source-note">12월 1일 당근 노출은 제공 시점의 값이며 하루 마감 여부는 미확인입니다. 네이버는 앞선 기간의 주간 기록입니다. 두 지표는 광고 효과의 인과관계를 나타내지 않습니다.</p>
-<p class="report-source-note">이전 R07.8에 수록된 마장동 사천본점의 운영 기록을 재구성했습니다. 관리자 원본을 이번 작업에서 다시 조회하지 않았습니다. 공개 승인 전 외부 공유 금지.</p>
+<p class="report-source-note">당근의 일별 노출과 네이버의 주간 유입은 서로 다른 지표입니다. 각 지표의 기간과 출처를 구분하여 확인합니다.</p>
+
 </div></section>
 
 <section class="section price-section" id="price" aria-labelledby="price-title"><div class="wrap">
-  <header class="price-prelude"><h2 class="price-heading" id="price-title">광고비는 대표님이.<br>기획과 운영은 Weplace가.</h2></header>
+  <header class="price-prelude"><h2 class="price-heading" id="price-title">광고비 설정은 대표님이.<br>Weplace는 기획과 서포트를.</h2></header>
   <div class="price-block">
     <div class="price-offer" id="offer-rates" tabindex="-1">
       <div class="offer-top"><h3>기획 · 제작 · 운영 월구독</h3>
-      <div class="price-base"><span>단독상품 기준 제안</span><strong>월 199만 원<svg class="pencil-strike" viewBox="0 0 180 30" preserveAspectRatio="none" aria-hidden="true"><path d="M3 24 Q83 15 177 5" stroke-width="3.7"/><path d="M7 26 Q95 15 174 7" stroke-width="1.5"/></svg></strong></div></div>
+      <div class="price-base"><span>단독상품 기준 제안가 · VAT 별도</span><strong>월 199만 원<svg class="pencil-strike" viewBox="0 0 180 30" preserveAspectRatio="none" aria-hidden="true"><path d="M3 24 Q83 15 177 5" stroke-width="3.7"/><path d="M7 26 Q95 15 174 7" stroke-width="1.5"/></svg></strong></div></div>
       <p class="offer-label">기존 고객 한정</p>
-      <p class="daily-main"><span>하루 약</span> <strong><b class="day-number">3</b>만 원</strong></p>
+      <p class="daily-main"><span>하루</span> <strong><b class="day-number">2</b>만 원대</strong></p>
       <p class="price-terms"><strong>3개월 이상 계약 · 월 88만 원</strong><br>30일 기준 환산 <span>· VAT 별도 · 광고비 별도</span></p>
       <details class="monthly-reveal" id="monthly-reveal">
         <summary><span>실제 월요금과 조건 보기</span></summary>
         <p class="actual-month">월 88만 원</p>
         <p class="actual-conditions"><span>3개월 이상 기본 월요금</span> · <span>VAT 별도</span> · <span>광고비 별도</span></p>
-        <p>기간 할인 전 월 880,000원을 30일로 나누면 하루 약 29,333원입니다. 실제 결제 주기는 계약 시 정합니다.</p>
+        <p>월 88만 원을 30일 기준으로 환산한 금액입니다. 실제 결제 주기는 계약 시 정합니다.</p>
       </details>
     </div>
     <div class="budget-side">
@@ -1195,13 +1193,15 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
     </div>
   </div>
   <details class="plain-detail terms-detail" id="terms"><summary>확인해야 하는 정보</summary><div class="detail-body"><h3>포함되는 일</h3><p>매장 1곳의 당근 운영을 대상으로 합니다. 기획, 비즈프로필 기본 안내, 이미지 2안·숏폼 1편(15~20초)·취합 수정 1회, 캠페인 1개, 주 1회 점검·최대 2회 조정, 정보 대조표 1장, 조건부 외국어 안내 초안 1건, 마감 보고 1회를 기본 범위로 제안합니다. 상세 조건은 위 <a href="#scope-details" id="open-scope">제공 범위</a>에서 확인할 수 있습니다.</p><p><strong>장기 구독의 월별 납품 수량·첫 세팅 이후 반복 제작 범위는 계약 전 확정합니다.</strong> 기간 선택만으로 위 작업을 매월 전량 새로 납품한다고 약정하지 않습니다. 첫 달 집중 세팅의 착수 조건과 범위, 실제 집행 일수는 자료 제공·매체 심사 일정을 고려해 계약 전에 정합니다.</p><h3>별도로 협의하는 일</h3><p>광고 충전금, 새 촬영·신규 홈페이지·맞춤 생성 영상·추가 매체 운영·전문 번역·상시 문의 응대는 포함되지 않습니다. 검색 정보의 실제 수정과 외국어 초안의 번역 검수·게시도 별도입니다. 기존 계약에 포함된 업무는 중복 청구하지 않습니다.</p><h3>시작 전에 함께 확인합니다</h3><ul><li>월 199만 원은 단독상품 기준으로 산정한 이번 제안가입니다. 기존 고객 월 88만 원은 3개월 이상 계약의 기간 할인 전 기본 월요금입니다. 두 금액 모두 VAT 별도입니다.</li><li>첫 달 집중 세팅은 1개월 120만 원(VAT 별도), VAT 포함 총액 1,320,000원입니다. 3·6·12개월은 VAT를 더한 같은 기간의 총액에서 각각 3%·6%·12%를 할인합니다. 소개 할인은 VAT와 기간 할인을 적용한 계약 총액에서 20만 원을 1회 차감하며, 소개 인정 기준·적용 시점은 계약 전에 확정합니다.</li><li>결제 주기·선납 여부·갱신·중도 종료 정산·자료 인계·수정 및 납품 일정은 최종 견적과 계약에서 정합니다. 화면 선택만으로 자동 갱신·결제·광고 충전은 이루어지지 않습니다.</li><li>광고비 상한·지역·집행 기간·변경과 중단 권한, 등록 업종·계정 권한·심사·사진 사용 권한을 확인한 뒤 착수합니다.</li><li>노출·클릭·문의·예약·매출·검색 순위·AI 인용은 보장하지 않습니다. 채널 표기는 플랫폼과의 공식 제휴를 의미하지 않습니다.</li></ul></div></details>
-  <div class="plan-intro"><h3>기간별 월 환산액</h3><p>VAT 포함 · 소개 할인 전</p></div>
-  <div class="plan-grid" aria-label="3·6·12개월 서비스 금액 비교">
+  <div class="owner-note"><p>좋은 매장을 만드는 일만큼,</p><h3>그 가치를 어떻게 알릴지 고민하는 일도 중요합니다.</h3><p>우리 매장의 다음 계절까지 내다보시는 대표님께, 필요한 운영 기간부터 함께 살펴봅니다.</p></div>
+  <div class="plan-intro"><h3>어느 기간부터 시작해 볼까요?</h3><p>기간을 선택하면 요금과 맞춤 질문을 확인할 수 있습니다.</p></div>
+  <div class="plan-grid" aria-label="1·3·6·12개월 서비스 기간 선택">
+    <article class="plan-card" data-months="1"><header><h4>1개월 <span class="period-name">첫 달 집중 세팅</span></h4></header><button type="button" class="period-choose" data-choose="1" aria-expanded="false" aria-controls="period-body-1" hidden>이 기간 살펴보기 <span aria-hidden="true">↘</span></button><div class="period-body" id="period-body-1"><p class="monthly"><strong>월 132만 원</strong></p><p class="plan-tax">VAT 포함 · 소개 할인 전</p><p class="plan-saving">첫 달 집중 세팅</p><details class="plan-more"><summary>계약 총액 및 상세 보기</summary><div class="plan-more-body"><p class="contract-total">1개월 총액 <span>1,320,000원</span></p><p>기본 요금 120만 원 · VAT 별도</p><p>월 환산 <b class="monthly-exact">1,320,000원</b> · VAT 포함</p><p class="savings-breakdown">할인 전 총액 <span class="gross-amount">1,320,000원</span><br>기간 할인 <span class="saving-exact">0원</span></p><p>첫 달에는 매장 정보와 광고 소재를 정리하고 당근 캠페인을 준비합니다.</p></div></details><div class="plan-survey"><fieldset><legend>이번 달에 가장 먼저 준비하고 싶은 것은?</legend><label><input type="radio" name="goal-1" value="매장 정보와 광고 소재"> <span>매장 정보와 광고 소재</span></label><label><input type="radio" name="goal-1" value="첫 광고 집행 준비"> <span>첫 광고 집행 준비</span></label><label><input type="radio" name="goal-1" value="어디서부터 시작할지 상담"> <span>어디서부터 시작할지 상담</span></label></fieldset><fieldset><legend>먼저 확인하고 싶은 것은?</legend><label><input type="radio" name="concern-1" value="광고비 범위"> <span>광고비 범위</span></label><label><input type="radio" name="concern-1" value="제작·관리 범위"> <span>제작·관리 범위</span></label><label><input type="radio" name="concern-1" value="계약 및 결제 조건"> <span>계약 및 결제 조건</span></label></fieldset><p class="small">선택 사항입니다. 응답은 문의 문구에만 반영됩니다.</p><button type="button" class="button secondary plan-inquire" data-inquire="1">이 기간으로 문의 작성</button></div></div></article>
     <article class="plan-card" data-months="3">
-      <header><h4>3개월 <span class="period-name">시작과 점검</span></h4></header>
+      <header><h4>3개월 <span class="period-name">시작과 점검</span></h4></header><button type="button" class="period-choose" data-choose="3" aria-expanded="false" aria-controls="period-body-3" hidden>이 기간 살펴보기 <span aria-hidden="true">↘</span></button><div class="period-body" id="period-body-3">
       <p class="monthly"><strong>월 90만 원대</strong></p>
       <p class="plan-tax">VAT 포함 · 소개 할인 전</p>
-      <p class="plan-saving">약 8만 7천 원 절감</p>
+      <p class="plan-saving">87,120원 절감</p>
       <details class="plan-more">
         <summary aria-label="3개월 계약 총액 및 상세 보기"><span>계약 총액 및 상세 보기</span></summary>
         <div class="plan-more-body">
@@ -1210,12 +1210,12 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
           <p class="savings-breakdown">할인 전 총액 <span class="gross-amount">2,904,000원</span><br>기간 할인 3% · <span class="saving-exact">87,120원</span></p>
         </div>
       </details>
-    </article>
-    <article class="plan-card recommended" data-months="6">
-      <header><h4>6개월 <span class="period-name">지속 운영</span></h4><span class="recommended-tag">추천</span></header>
+    <div class="plan-survey"><fieldset><legend>처음 세 달 동안 무엇을 확인하고 싶으세요?</legend><label><input type="radio" name="goal-3" value="새로운 이웃에게 알리기"> <span>새로운 이웃에게 알리기</span></label><label><input type="radio" name="goal-3" value="광고 반응과 문의 확인"> <span>광고 반응과 문의 확인</span></label><label><input type="radio" name="goal-3" value="매장 정보와 광고의 연결"> <span>매장 정보와 광고의 연결</span></label></fieldset><fieldset><legend>먼저 확인하고 싶은 것은?</legend><label><input type="radio" name="concern-3" value="광고비 범위"> <span>광고비 범위</span></label><label><input type="radio" name="concern-3" value="제작·관리 범위"> <span>제작·관리 범위</span></label><label><input type="radio" name="concern-3" value="계약 및 결제 조건"> <span>계약 및 결제 조건</span></label></fieldset><p class="small">선택 사항입니다. 응답은 문의 문구에만 반영됩니다.</p><button type="button" class="button secondary plan-inquire" data-inquire="3">이 기간으로 문의 작성</button></div></div></article>
+    <article class="plan-card" data-months="6">
+      <header><h4>6개월 <span class="period-name">지속 운영</span></h4></header><button type="button" class="period-choose" data-choose="6" aria-expanded="false" aria-controls="period-body-6" hidden>이 기간 살펴보기 <span aria-hidden="true">↘</span></button><div class="period-body" id="period-body-6">
       <p class="monthly"><strong>월 90만 원대 초반</strong></p>
       <p class="plan-tax">VAT 포함 · 소개 할인 전</p>
-      <p class="plan-saving">약 34만 8천 원 절감</p>
+      <p class="plan-saving">348,480원 절감</p>
       <details class="plan-more">
         <summary aria-label="6개월 계약 총액 및 상세 보기"><span>계약 총액 및 상세 보기</span></summary>
         <div class="plan-more-body">
@@ -1226,9 +1226,9 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
           <p class="repeat-basis">동일한 기간과 제공 조건을 가정한 요금 비교입니다. 실제 갱신 요금은 계약 시 정합니다.</p>
         </div>
       </details>
-    </article>
+    <div class="plan-survey"><fieldset><legend>반 년 동안 어떤 변화를 살펴볼까요?</legend><label><input type="radio" name="goal-6" value="생활권별 반응"> <span>생활권별 반응</span></label><label><input type="radio" name="goal-6" value="광고 소재 개선"> <span>광고 소재 개선</span></label><label><input type="radio" name="goal-6" value="방문과 문의 흐름"> <span>방문과 문의 흐름</span></label></fieldset><fieldset><legend>먼저 확인하고 싶은 것은?</legend><label><input type="radio" name="concern-6" value="광고비 범위"> <span>광고비 범위</span></label><label><input type="radio" name="concern-6" value="제작·관리 범위"> <span>제작·관리 범위</span></label><label><input type="radio" name="concern-6" value="계약 및 결제 조건"> <span>계약 및 결제 조건</span></label></fieldset><p class="small">선택 사항입니다. 응답은 문의 문구에만 반영됩니다.</p><button type="button" class="button secondary plan-inquire" data-inquire="6">이 기간으로 문의 작성</button></div></div></article>
     <article class="plan-card" data-months="12">
-      <header><h4>12개월 <span class="period-name">장기 운영</span></h4></header>
+      <header><h4>12개월 <span class="period-name">장기 운영</span></h4></header><button type="button" class="period-choose" data-choose="12" aria-expanded="false" aria-controls="period-body-12" hidden>이 기간 살펴보기 <span aria-hidden="true">↘</span></button><div class="period-body" id="period-body-12">
       <p class="monthly"><strong>월 80만 원대</strong></p>
       <p class="plan-tax">VAT 포함 · 소개 할인 전</p>
       <p class="plan-saving">기간 할인 12%</p>
@@ -1237,23 +1237,19 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
         <div class="plan-more-body">
           <p class="contract-total">12개월 총액 <span>10,222,080원</span></p>
           <p>월 환산 <b class="monthly-exact">851,840원</b> · VAT 포함</p>
-          <p class="savings-breakdown">할인 전 총액 <span class="gross-amount">11,616,000원</span><br>기간 할인 12% · <span class="saving-exact">1,393,920원</span> · <span class="saving-approx">약 139만 4천 원 절감</span></p>
+          <p class="savings-breakdown">할인 전 총액 <span class="gross-amount">11,616,000원</span><br>기간 할인 12% · <span class="saving-exact">1,393,920원</span> · <span class="saving-approx">1,393,920원 절감</span></p>
           <p class="period-repeat">6개월 계약을 같은 조건으로 두 번 진행할 때보다 <strong class="repeat-saving">696,960원</strong> 절감합니다.</p>
           <p class="repeat-basis">동일한 기간과 제공 조건을 가정한 요금 비교입니다. 실제 갱신 요금은 계약 시 정합니다.</p>
         </div>
       </details>
-    </article>
+    <div class="plan-survey"><fieldset><legend>우리 매장의 다음 한 해에서 중요한 것은?</legend><label><input type="radio" name="goal-12" value="계절별 고객 변화"> <span>계절별 고객 변화</span></label><label><input type="radio" name="goal-12" value="꾸준한 신규 고객 유입"> <span>꾸준한 신규 고객 유입</span></label><label><input type="radio" name="goal-12" value="운영비와 매출 흐름"> <span>운영비와 매출 흐름</span></label></fieldset><fieldset><legend>먼저 확인하고 싶은 것은?</legend><label><input type="radio" name="concern-12" value="광고비 범위"> <span>광고비 범위</span></label><label><input type="radio" name="concern-12" value="제작·관리 범위"> <span>제작·관리 범위</span></label><label><input type="radio" name="concern-12" value="계약 및 결제 조건"> <span>계약 및 결제 조건</span></label></fieldset><p class="small">선택 사항입니다. 응답은 문의 문구에만 반영됩니다.</p><button type="button" class="button secondary plan-inquire" data-inquire="12">이 기간으로 문의 작성</button></div></div></article>
   </div>
-  <p class="price-amount-note">절감액은 같은 기간의 VAT 포함 기본요금 총액을 기준으로 합니다. ‘약’으로 표시한 절감액은 천 원 단위로 반올림했습니다.</p>
-  <div class="pilot-offer">
-    <div><h4>1개월 · 첫 달 집중 세팅</h4><p class="pilot-scope">첫 달에는 매장 정보와 광고 소재를 정리하고 당근 캠페인을 준비합니다.</p></div>
-    <p class="pilot-price"><strong>120만 원</strong> / VAT 별도<span>VAT 포함 총액 1,320,000원</span></p>
-  </div>
+  <p id="period-hint" class="price-amount-note" role="status">절감액은 같은 기간의 VAT 포함 기본요금 총액을 기준으로 합니다.</p>
   <details class="plain-detail plan-detail" id="plan-options"><summary>기간·소개 할인·광고비 직접 계산</summary><div class="detail-body">
     <p class="calc-intro">소개 할인은 VAT와 기간 할인을 반영한 뒤, <strong>계약당 한 번 20만 원</strong>을 차감합니다. 적용 조건은 계약 전에 확인합니다.</p>
-    <div class="calculator" id="plan-calculator"><div class="form-row"><div><label for="plan">검토할 기간</label><select id="plan"><option value="1">1개월 · 첫 달 집중 세팅 · 120만 원</option><option value="3">3개월 · 3% 할인</option><option value="6" selected>6개월 · 6% 할인</option><option value="12">12개월 · 12% 할인</option></select></div><div><label for="referral" class="referral-toggle"><input id="referral" type="checkbox"><span>소개 할인 적용 시<br><span class="small">계약 총액에서 200,000원 차감</span></span></label></div></div>
-    <dl class="calculation-list" aria-live="polite"><div><dt id="base-label">880,000원 × 6개월</dt><dd id="base-amount">5,280,000원</dd></div><div><dt>VAT 10% 반영 후</dt><dd id="vat-amount">5,808,000원</dd></div><div><dt id="discount-label">기간 할인 6%</dt><dd id="discount-amount">−348,480원</dd></div><div><dt>소개 할인</dt><dd id="referral-amount">미적용</dd></div><div class="final-total"><dt>서비스 계약 총액 · VAT 포함</dt><dd id="contract-total">5,459,520원</dd></div><div><dt>월 환산 · 비교용</dt><dd id="monthly-equivalent">909,920원</dd></div></dl><p class="form-note">광고 충전금과 기존 서비스 비용은 별도입니다. 희망하는 기간을 자유롭게 선택해 비교할 수 있습니다. 계약과 결제는 상담 후 결정합니다.</p>
-    <details class="plain-detail" id="budget-details"><summary>광고비까지 합쳐 보기</summary><div class="detail-body"><label for="budget">선택 기간 전체의 광고 충전 계획 <span class="small">(원 · 선택)</span></label><input id="budget" type="text" inputmode="numeric" pattern="[0-9, ]*" placeholder="전체 기간 광고비 · 미정 가능" autocomplete="off" aria-describedby="budget-help budget-error" aria-invalid="false"><button class="text-button" type="button" id="budget-clear">미정으로 두기</button><p class="budget-error" id="budget-error" role="status"></p><div class="budget-total"><span>서비스 총액 + 입력한 광고비</span><strong id="total" aria-live="polite">5,459,520원 + 광고비</strong></div><p class="small" id="budget-help">선택 기간 전체의 충전금을 한 번만 더합니다. 광고비에 VAT를 다시 붙이지 않으며 기존 서비스 비용은 별도입니다.</p></div></details>
+    <div class="calculator" id="plan-calculator"><div class="form-row"><div><label for="plan">검토할 기간</label><select id="plan"><option value="" selected disabled>기간을 선택해 주세요</option><option value="1">1개월 · 첫 달 집중 세팅 · 120만 원</option><option value="3">3개월 · 3% 할인</option><option value="6">6개월 · 6% 할인</option><option value="12">12개월 · 12% 할인</option></select></div><div><label for="referral" class="referral-toggle"><input id="referral" type="checkbox"><span>소개 할인 적용 시<br><span class="small">계약 총액에서 200,000원 차감</span></span></label></div></div>
+    <div id="calculated-details" hidden><dl class="calculation-list" aria-live="polite"><div><dt id="base-label">880,000원 × 6개월</dt><dd id="base-amount">5,280,000원</dd></div><div><dt>VAT 10% 반영 후</dt><dd id="vat-amount">5,808,000원</dd></div><div><dt id="discount-label">기간 할인 6%</dt><dd id="discount-amount">−348,480원</dd></div><div><dt>소개 할인</dt><dd id="referral-amount">미적용</dd></div><div class="final-total"><dt>서비스 계약 총액 · VAT 포함</dt><dd id="contract-total">5,459,520원</dd></div><div><dt>월 환산 · 비교용</dt><dd id="monthly-equivalent">909,920원</dd></div></dl><p class="form-note">광고 충전금과 기존 서비스 비용은 별도입니다. 희망하는 기간을 자유롭게 선택해 비교할 수 있습니다. 계약과 결제는 상담 후 결정합니다.</p>
+    <details class="plain-detail" id="budget-details"><summary>광고비까지 합쳐 보기</summary><div class="detail-body"><label for="budget">선택 기간 전체의 광고 충전 계획 <span class="small">(원 · 선택)</span></label><input id="budget" type="text" inputmode="numeric" pattern="[0-9, ]*" placeholder="전체 기간 광고비 · 미정 가능" autocomplete="off" aria-describedby="budget-help budget-error" aria-invalid="false"><button class="text-button" type="button" id="budget-clear">미정으로 두기</button><p class="budget-error" id="budget-error" role="status"></p><div class="budget-total"><span>서비스 총액 + 입력한 광고비</span><strong id="total" aria-live="polite">5,459,520원 + 광고비</strong></div><p class="small" id="budget-help">선택 기간 전체의 충전금을 한 번만 더합니다. 광고비에 VAT를 다시 붙이지 않으며 기존 서비스 비용은 별도입니다.</p></div></details></div>
   </div>
   </div></details>
   <p class="offer-note">기존 고객을 위한 추가 운영 제안입니다. 실제 제공 범위와 결제·중도 종료 조건은 계약 전에 확정합니다.</p>
@@ -1314,8 +1310,8 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
   </div>
   <div class="little-field" id="question-card" hidden>
     <header class="field-copy">
-      <h3 id="field-title">조금씩, 더 선명해집니다.</h3>
-      <p id="field-guide"><span id="plant-guide">가운데 당근을 눌러 나만의 밭에 <span class="keep-phrase">한 포기씩 심어 보세요.</span></span><span id="full-guide" hidden>밭을 가득 채웠어요. <span class="keep-phrase">원하면 다시 심을 수 있어요.</span></span></p>
+      <h3 id="field-title">포기하지 말고, 한 포기씩.</h3>
+      <p id="field-guide"><span id="plant-guide">칠전팔기. 가운데 당근을 눌러 <span class="keep-phrase">한 포기씩 심어 보세요.</span></span><span id="full-guide" hidden>칠전팔기, 78포기. <span class="keep-phrase">포기하지 않고 가득 채웠네요.</span></span></p>
     </header>
     <div class="field-frame" id="field-frame">
       <div class="field-stage">
@@ -1398,15 +1394,15 @@ html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="
       <div class="field-footer">
         <span id="harvest-status" role="status" aria-live="polite" aria-atomic="true"><span id="field-stage-name">볕을 머금은 흙</span><span class="sr-only" id="field-live-count"></span></span>
         <div class="field-preferences" role="group" aria-label="당근밭 감각 설정">
-          <label hidden><input type="checkbox" id="field-sound">소리</label>
-          <label hidden><input type="checkbox" id="field-haptic">진동</label>
+          <label hidden><input type="checkbox" id="field-sound" checked>소리</label>
+          <label hidden><input type="checkbox" id="field-haptic" checked>진동</label>
         </div>
       </div>
     </div>
     <div class="field-tools"><details class="field-details" id="field-details">
-      <summary>심은 포기 수 보기</summary>
-      <p>전체 <span id="field-limit">88</span>포기 중 <strong><span id="harvest-count">0</span>포기</strong>를 심었습니다. <span class="keep-phrase">진행률 <b id="field-percent">0%</b></span></p>
-      <p>심은 수는 이 밭의 놀이 기록입니다.</p>
+      <summary>심은 포기 수 · 칠전팔기</summary>
+      <p>전체 <span id="field-limit">78</span>포기 중 <strong><span id="harvest-count">0</span>포기</strong>를 심었습니다. <span class="keep-phrase">진행률 <b id="field-percent">0%</b></span></p>
+      <p>여기서 포기는 포기하는 것이 아니라, 심는 것입니다. 놀이 기록이며 광고 성과와는 무관합니다.</p>
     </details>
     <button class="field-reset" type="button" id="field-reset" hidden>다시 심기</button></div>
   </div>
@@ -1490,6 +1486,7 @@ function quote(plan = PLANS[$('plan').value] || PLANS[6], withReferral = $('refe
   return {plan,base,gross,discount,referral,total:gross-discount-referral};
 }
 function updateBudget(){
+  $('calculated-details').hidden = !$('plan').value;
   const q=quote();
   $('base-label').textContent=won(q.plan.monthly)+' × '+q.plan.months+'개월';
   $('base-amount').textContent=won(q.base);
@@ -1506,7 +1503,7 @@ function updateBudget(){
   return budget;
 }
 $('open-plans').addEventListener('click',()=>{$('plan-options').open=true;});
-$('plan').addEventListener('change',updateBudget);
+$('plan').addEventListener('change',()=>{selectPeriod(Number($('plan').value),false);});
 $('referral').addEventListener('change',updateBudget);
 $('budget').addEventListener('input',updateBudget);
 $('budget').addEventListener('blur',()=>{const b=updateBudget();if(b.kind==='valid')$('budget').value=b.amount.toLocaleString('ko-KR');});
@@ -1519,8 +1516,8 @@ const request=$('request');
 $('question-card').hidden = false;
 $('contact').hidden = false;
 const harvest = $('harvest');
-const fieldStore = 'weplace.r079.planted';
-const fieldLimit = 88;
+const fieldStore = 'weplace.release78.planted';
+const fieldLimit = 78;
 const fieldCenter = {x:300, y:224};
 const beds = $('field-beds');
 const canopy = $('field-plants');
@@ -1551,7 +1548,7 @@ function prepareField() {
   let distance = 0;
   for (let step = 0; step <= 480; step++) {
     const t = step / 480;
-    const radius = 1 - .495 * t;
+    const radius = 1 - .40 * t;
     const angle = (-.80 + 4.90 * t) * Math.PI;
     const u = radius * Math.cos(angle);
     const v = radius * Math.sin(angle);
@@ -1724,7 +1721,7 @@ function saveField() {
 }
 function readField() {
   try {
-    for (const key of [fieldStore, 'weplace.r078.planted', 'weplace.r077.planted']) {
+    for (const key of [fieldStore]) {
       const raw = sessionStorage.getItem(key);
       if (raw !== null && /^\d+$/.test(raw) && Number(raw) <= fieldLimit) return Number(raw);
     }
@@ -1742,39 +1739,36 @@ hapticToggle.parentElement.hidden = typeof navigator.vibrate !== 'function';
 let fieldAudio;
 let lastTone = -Infinity;
 let lastPulse = -Infinity;
-function wakeFieldAudio() {
+async function wakeFieldAudio() {
+  if (!FieldAudio) return false;
   if (!fieldAudio) fieldAudio = new FieldAudio();
-  if (fieldAudio.state !== 'running') fieldAudio.resume().catch(() => { soundToggle.checked = false; });
+  if (fieldAudio.state !== 'running') await fieldAudio.resume();
+  return fieldAudio.state === 'running';
 }
 soundToggle.addEventListener('change', event => {
-  if (!event.isTrusted || !soundToggle.checked) return;
-  try { wakeFieldAudio(); } catch { soundToggle.checked = false; }
+  if (event.isTrusted && soundToggle.checked) wakeFieldAudio().catch(()=>{soundToggle.checked=false;});
 });
-function fieldFeedback() {
+async function fieldFeedback() {
   const now = performance.now();
-  if (hapticToggle.checked && now - lastPulse >= 120) {
+  if (hapticToggle.checked && typeof navigator.vibrate === 'function' && now - lastPulse >= 120) {
     lastPulse = now;
     try { navigator.vibrate(10); } catch { hapticToggle.checked = false; }
   }
-  if (!soundToggle.checked || now - lastTone < 120) return;
+  if (!soundToggle.checked || !FieldAudio || now - lastTone < 120) return;
   lastTone = now;
   try {
-    wakeFieldAudio();
-    if (fieldAudio.state !== 'running') return;
+    if (!(await wakeFieldAudio()) || !soundToggle.checked) return;
     const time = fieldAudio.currentTime;
-    const tone = fieldAudio.createOscillator();
-    const volume = fieldAudio.createGain();
+    const tone = fieldAudio.createOscillator(), volume = fieldAudio.createGain();
     tone.type = 'sine';
     tone.frequency.setValueAtTime(565, time);
     tone.frequency.exponentialRampToValueAtTime(245, time + .065);
     volume.gain.setValueAtTime(.001, time);
-    volume.gain.exponentialRampToValueAtTime(.065, time + .004);
+    volume.gain.exponentialRampToValueAtTime(.04, time + .004);
     volume.gain.exponentialRampToValueAtTime(.001, time + .075);
-    tone.connect(volume);
-    volume.connect(fieldAudio.destination);
+    tone.connect(volume); volume.connect(fieldAudio.destination);
     tone.onended = () => { tone.disconnect(); volume.disconnect(); };
-    tone.start(time);
-    tone.stop(time + .08);
+    tone.start(time); tone.stop(time + .08);
   } catch { soundToggle.checked = false; }
 }
 
@@ -1808,10 +1802,19 @@ $('field-reset').addEventListener('click', () => {
 });
 
 function buildDraft(){
+  if (!$('plan').value) {
+    document.querySelector('.period-choose').focus();
+    document.querySelector('.plan-intro').scrollIntoView({block:'center'});
+    $('period-hint').textContent='검토할 기간을 먼저 선택해 주세요.';
+    return false;
+  }
   const b=updateBudget();
   if(b.kind==='invalid'){$('plan-options').open=true;$('budget-details').open=true;$('budget').focus();return false;}
   const q=quote();
-  $('message').value=`안녕하세요. 우리 매장의 당근 광고 운영을 상담하고 싶습니다.\n\n검토 기간: ${q.plan.months}개월\n${q.plan.months === 1 ? '상품: 첫 달 집중 세팅\n' : ''}기본 월요금: ${won(q.plan.monthly)} (VAT 별도)\nVAT 10% 포함 기간 총액: ${won(q.gross)}\n기간 할인: ${Math.round(q.plan.discount*100)}% / ${won(q.discount)}\n소개 할인: ${q.referral?won(q.referral)+' (적용 조건 확인 필요)':'미적용'}\n서비스 계약 총액: ${won(q.total)} (VAT 포함)\n월 환산액: ${won(Math.round(q.total/q.plan.months))} (비교용·원 단위 반올림)\n\n광고비는 별도이며 충전금액은 대표님 재량입니다.\n선택 기간 전체 광고 충전 계획: ${b.kind==='valid'?won(b.amount):'미정'}\n${b.kind==='valid'?'서비스와 광고비 합계: '+won(q.total+b.amount)+'\n':''}기존에 이용 중인 서비스 비용은 위 금액에 포함되지 않습니다.\n\n가격 검토안이며, 월별 실제 제공 범위·세팅 이후 반복 제작·납품·결제 주기·소개 적용·갱신·중도 종료 정산·자료 인계를 계약 전에 확인하고 싶습니다.\n다섯 접점 전체 운영은 포함되지 않는 것으로 이해했습니다.\n이 초안만으로 계약·결제·광고 충전은 진행되지 않습니다.`;
+  $('message').value=`안녕하세요. 우리 매장의 당근 광고 운영을 상담하고 싶습니다.\n\n검토 기간: ${q.plan.months}개월\n${q.plan.months === 1 ? '상품: 첫 달 집중 세팅\n' : ''}기본 월요금: ${won(q.plan.monthly)} (VAT 별도)\nVAT 10% 포함 기간 총액: ${won(q.gross)}\n기간 할인: ${Math.round(q.plan.discount*100)}% / ${won(q.discount)}\n소개 할인: ${q.referral?won(q.referral)+' (적용 조건 확인 필요)':'미적용'}\n서비스 계약 총액: ${won(q.total)} (VAT 포함)\n월 환산액: ${q.total%q.plan.months?'약 ':''}${won(Math.round(q.total/q.plan.months))} (VAT 포함)\n\n광고비는 별도이며 대표님이 예산을 정합니다.\n선택 기간 전체 광고 충전 계획: ${b.kind==='valid'?won(b.amount):'미정'}\n${b.kind==='valid'?'서비스와 광고비 합계: '+won(q.total+b.amount)+'\n':''}기존에 이용 중인 서비스 비용은 위 금액에 포함되지 않습니다.\n\n가격 검토안이며, 월별 실제 제공 범위·세팅 이후 반복 제작·납품·결제 주기·소개 적용·갱신·중도 종료 정산·자료 인계를 계약 전에 확인하고 싶습니다.\n다섯 접점 전체 운영은 포함되지 않는 것으로 이해했습니다.\n이 초안만으로 계약·결제·광고 충전은 진행되지 않습니다.`;
+  const selectedGoal=document.querySelector('input[name="goal-'+q.plan.months+'"]:checked');
+  const selectedConcern=document.querySelector('input[name="concern-'+q.plan.months+'"]:checked');
+  if(selectedGoal || selectedConcern) $('message').value += '\n\n상담에서 살펴볼 내용\n' + (selectedGoal?'운영 목표: '+selectedGoal.value+'\n':'') + (selectedConcern?'확인할 사항: '+selectedConcern.value:'');
   return true;
 }
 $('contact').addEventListener('click',()=>{if(!buildDraft())return;$('status').textContent='아직 발송되지 않은 초안입니다.';request.showModal();document.body.classList.add('modal-open');refreshRabbit();});
@@ -1832,28 +1835,17 @@ $('save').addEventListener('click',()=>{
   const blob=new Blob(['\uFEFF'+$('message').value],{type:'text/plain;charset=utf-8'});
   const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='WEPLACE_우리매장_문의초안_RELEASE.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);$('status').textContent='TXT 저장을 요청했습니다. 브라우저의 다운로드 목록을 확인해 주세요.';
 });
-// Exact contract arithmetic stays in quote(). The cards round for display only.
-function approxWon(value) {
-  const thousands = Math.round(value / 1000);
-  const tens = Math.floor(thousands / 10);
-  const rest = thousands % 10;
-  const units = [];
-  if (tens) units.push(tens + '만');
-  if (rest) units.push(rest + '천');
-  return '약 ' + (units.join(' ') || '0') + ' 원';
-}
-
 function renderPlanCards() {
   for (const card of document.querySelectorAll('.plan-card[data-months]')) {
     const months = Number(card.dataset.months);
     const q = quote(PLANS[months], false);
     const rateText = '기간 할인 ' + Math.round(q.plan.discount * 100) + '%';
-    const roundedSaving = approxWon(q.discount) + ' 절감';
+    const roundedSaving = won(q.discount) + ' 절감';
     const monthly = q.total / months;
     const band = Math.floor(monthly / 100000);
     const qualifier = monthly % 100000 < 20000 ? ' 초반' : '';
-    card.querySelector('.monthly strong').textContent = '월 ' + (band * 10) + '만 원대' + qualifier;
-    card.querySelector('.plan-saving').textContent = months === 12 ? rateText : roundedSaving;
+    card.querySelector('.monthly strong').textContent = months === 1 ? '월 132만 원' : '월 ' + (band * 10) + '만 원대' + qualifier;
+    card.querySelector('.plan-saving').textContent = months === 1 ? '첫 달 집중 세팅' : months === 12 ? rateText : roundedSaving;
     card.querySelector('.contract-total span').textContent = won(q.total);
     card.querySelector('.gross-amount').textContent = won(q.gross);
     card.querySelector('.saving-exact').textContent = won(q.discount);
@@ -2040,15 +2032,8 @@ const reportPlot = document.getElementById('evidence-plot');
 const reportFullLabel = reportPlot.getAttribute('aria-label');
 function refreshReportPlot(view){
   reportChart.dataset.view=view;
-  const max=view==='naver'?1200:8000;
-  for(const [i,t] of [...reportPlot.querySelectorAll('.metric-tick')].entries())t.querySelector('span').textContent=(i*max/4).toLocaleString('ko-KR');
-  for(const point of reportPlot.querySelectorAll('[data-value]')) point.style.setProperty('--level',(Number(point.dataset.value)/max*100)+'%');
-  const line=reportPlot.querySelector('.metric-line');line.setAttribute('viewBox','0 0 600 '+max);
-  for(const path of line.querySelectorAll('path'))path.setAttribute('d',`M100 ${max-405} L300 ${max-1085} L500 ${max-1122}`);
-  if(view==='all'){reportPlot.setAttribute('aria-label',reportFullLabel);return;}
-  const label=view==='daangn'?'당근 일별 광고 노출':'네이버 주간 플레이스 유입';
-  const points=[...reportPlot.querySelectorAll('[data-value][data-series="'+view+'"]')].map(p=>p.dataset.period+' '+Number(p.dataset.value).toLocaleString('ko-KR')+'회');
-  reportPlot.setAttribute('aria-label',label+'. '+points.join(', ')+'. 선형 눈금 0~'+max.toLocaleString('ko-KR')+'회.');
+  const labels={all:'당근 일별 노출과 네이버 주간 유입',daangn:'당근 일별 광고 노출',naver:'네이버 주간 플레이스 유입'};
+  reportPlot.setAttribute('aria-label',labels[view]+' 보고서 양식. 실제 수치는 아직 입력되지 않았습니다.');
 }
 function selectReport(button) {
   const view = button.dataset.reportView;
@@ -2091,6 +2076,33 @@ if ('IntersectionObserver' in window) {
   for (const scene of document.querySelectorAll('#compare-title,.orbit-map,#scope-title,#focus-break,#reporting-title,#price-title,.purpose-figure,#next-title')) sceneObserver.observe(scene);
 }
 renderPlanCards();
+const periodButtons=[...document.querySelectorAll('.period-choose')];
+function selectPeriod(months, moveFocus=false){
+  if(!PLANS[months]) return;
+  const old=$('plan').value;
+  $('plan').value=String(months);
+  if(old && old!==String(months)) $('budget').value='';
+  for(const button of periodButtons){
+    const selected=Number(button.dataset.choose)===months;
+    button.setAttribute('aria-expanded',String(selected));
+    button.closest('.plan-card').classList.toggle('selected-period',selected);
+    $(button.getAttribute('aria-controls')).hidden=!selected;
+  }
+  $('period-hint').textContent=months+'개월을 살펴보고 있습니다. 선택은 계약이 아닙니다.';
+  updateBudget();
+  if(moveFocus) $( 'period-body-'+months ).querySelector('.monthly').scrollIntoView({block:'nearest'});
+}
+for(const button of periodButtons){
+  button.hidden=false;
+  const body=$(button.getAttribute('aria-controls'));body.hidden=true;
+  button.addEventListener('click',()=>{
+    const m=Number(button.dataset.choose);
+    if(button.getAttribute('aria-expanded')==='true'){
+      body.hidden=true;button.setAttribute('aria-expanded','false');button.closest('.plan-card').classList.remove('selected-period');$('plan').value='';$('budget').value='';updateBudget();$('period-hint').textContent='검토할 기간을 선택해 주세요.';
+    }else selectPeriod(m,true);
+  });
+}
+for(const button of document.querySelectorAll('.plan-inquire')) button.addEventListener('click',()=>{selectPeriod(Number(button.dataset.inquire));$('contact').click();});
 updateBudget();
 </script>
 </body>
